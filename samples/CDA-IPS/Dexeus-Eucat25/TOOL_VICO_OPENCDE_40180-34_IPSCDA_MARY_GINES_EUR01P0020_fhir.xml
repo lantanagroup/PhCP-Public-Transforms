@@ -2,12 +2,12 @@
 <Bundle xmlns="http://hl7.org/fhir">
    <identifier>
       <system value="urn:ietf:rfc:3986"/>
-      <value value="urn:uuid:cb30ffe6-ffc1-4f69-b79d-d2ff1532d83f"/>
+      <value value="urn:uuid:c8cde41a-b011-42a2-aa17-58dcb89b3c9b"/>
    </identifier>
    <type value="document"/>
-   <timestamp value="2025-06-20T11:28:14.3357119+02:00"/>
+   <timestamp value="2025-06-25T12:20:37.5778578+02:00"/>
    <entry>
-      <fullUrl value="urn:uuid:c6cbc401-ac80-4579-9380-8d6df90c492c"/>
+      <fullUrl value="urn:uuid:3937bac2-a278-4432-b920-33beda81518a"/>
       <resource>
          <Composition>
             <language value="en-GB"/>
@@ -118,7 +118,7 @@
             </text>
             <identifier>
                <system value="urn:ietf:rfc:3986"/>
-               <value value="urn:uuid:c6cbc401-ac80-4579-9380-8d6df90c492c"/>
+               <value value="urn:uuid:3937bac2-a278-4432-b920-33beda81518a"/>
             </identifier>
             <status value="final"/>
             <type>
@@ -129,11 +129,11 @@
                </coding>
             </type>
             <subject>
-               <reference value="urn:uuid:a885b2c3-6356-464d-81aa-87e516115de4"/>
+               <reference value="urn:uuid:a1acf22a-f0a0-4d6c-a092-e53d778b4cc6"/>
             </subject>
             <date value="2025-06-19T11:06:00+02:00"/>
             <author>
-               <reference value="urn:uuid:a9992ed6-b51e-4ce4-8e2a-c163fa066d30"/>
+               <reference value="urn:uuid:3d5390ab-0540-4c49-b16a-e463b9e50bc4"/>
             </author>
             <title value="International Patient Summary."/>
             <confidentiality value="N"/>
@@ -141,11 +141,11 @@
                <mode value="legal"/>
                <time value="2025-06-19T11:06:00+02:00"/>
                <party>
-                  <reference value="urn:uuid:ed2f54ab-4790-4611-a357-2a875bb0da3b"/>
+                  <reference value="urn:uuid:2a1efe1b-cea1-41a4-b1f7-b200de29120d"/>
                </party>
             </attester>
             <custodian>
-               <reference value="urn:uuid:c331989d-7ef9-4f06-88c7-c403c2f66af1"/>
+               <reference value="urn:uuid:18f78b84-e904-4c5e-9e46-28628907e283"/>
             </custodian>
             <relatesTo>
                <code value="transforms"/>
@@ -177,7 +177,7 @@
                </text>
                <!--2.16.840.1.113883.10.22.4.4-->
                <entry>
-                  <reference value="urn:uuid:5b245501-b13e-4cb5-b106-5e8145257894"/>
+                  <reference value="urn:uuid:2c076f2f-7064-48a0-9e03-16a010c059b9"/>
                </entry>
             </section>
             <section>
@@ -192,12 +192,27 @@
                <text>
                   <status value="generated"/>
                   <div xmlns="http://www.w3.org/1999/xhtml">
-                     <span>No known allergies</span>
+                     <table>
+                        <tbody>
+                           <tr>
+                              <th>Alert</th>
+                              <th>Causative agent</th>
+                              <th>Manifestation</th>
+                              <th>Onset time</th>
+                           </tr>
+                           <tr>
+                              <td>ALTM 416098002 Drug allergy</td>
+                              <td>SNOMED CT 294499007 Allergy to penicillin G</td>
+                              <td>No Disponible</td>
+                              <td>2025-06-13</td>
+                           </tr>
+                        </tbody>
+                     </table>
                   </div>
                </text>
                <!--2.16.840.1.113883.10.22.4.5-->
                <entry>
-                  <reference value="urn:uuid:7442bdf7-8c66-4483-997f-8b9a5a4dc453"/>
+                  <reference value="urn:uuid:df97f6f1-7eac-4d38-a8b9-18847a14f2ff"/>
                </entry>
             </section>
             <section>
@@ -217,7 +232,7 @@
                </text>
                <!--2.16.840.1.113883.10.22.4.7-->
                <entry>
-                  <reference value="urn:uuid:d6df5623-6b0d-426e-97e4-215806bc8e4a"/>
+                  <reference value="urn:uuid:23881aec-86f9-4ac7-bb03-d03aaca68bc0"/>
                </entry>
             </section>
             <section>
@@ -290,14 +305,14 @@
                </text>
                <!--2.16.840.1.113883.10.22.4.15-->
                <entry>
-                  <reference value="urn:uuid:a6aac346-65b3-4579-8a9b-fd792a45583a"/>
+                  <reference value="urn:uuid:16db6a45-dfa3-498e-b682-161ee0376a35"/>
                </entry>
             </section>
          </Composition>
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:a885b2c3-6356-464d-81aa-87e516115de4"/>
+      <fullUrl value="urn:uuid:a1acf22a-f0a0-4d6c-a092-e53d778b4cc6"/>
       <resource>
          <Patient>
             <meta>
@@ -346,7 +361,7 @@
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:a9992ed6-b51e-4ce4-8e2a-c163fa066d30"/>
+      <fullUrl value="urn:uuid:3d5390ab-0540-4c49-b16a-e463b9e50bc4"/>
       <resource>
          <Practitioner><!--ClinicalDocument[cda:id[@root="2.16.840.1.113883.4.292.20.1.1.1.23"]]/author-->
             <meta>
@@ -398,7 +413,7 @@
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:c331989d-7ef9-4f06-88c7-c403c2f66af1"/>
+      <fullUrl value="urn:uuid:18f78b84-e904-4c5e-9e46-28628907e283"/>
       <resource>
          <Organization>
             <identifier>
@@ -423,7 +438,7 @@
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:ed2f54ab-4790-4611-a357-2a875bb0da3b"/>
+      <fullUrl value="urn:uuid:2a1efe1b-cea1-41a4-b1f7-b200de29120d"/>
       <resource>
          <Practitioner><!--ClinicalDocument[cda:id[@root="2.16.840.1.113883.4.292.20.1.1.1.23"]]/legalAuthenticator-->
             <meta>
@@ -455,7 +470,7 @@
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:5b245501-b13e-4cb5-b106-5e8145257894"/>
+      <fullUrl value="urn:uuid:2c076f2f-7064-48a0-9e03-16a010c059b9"/>
       <resource>
          <MedicationRequest>
             <meta>
@@ -475,15 +490,19 @@
                </coding>
             </medicationCodeableConcept>
             <subject>
-               <reference value="urn:uuid:a885b2c3-6356-464d-81aa-87e516115de4"/>
+               <reference value="urn:uuid:a1acf22a-f0a0-4d6c-a092-e53d778b4cc6"/>
             </subject>
          </MedicationRequest>
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:7442bdf7-8c66-4483-997f-8b9a5a4dc453"/>
+      <fullUrl value="urn:uuid:df97f6f1-7eac-4d38-a8b9-18847a14f2ff"/>
       <resource>
          <AllergyIntolerance>
+            <identifier>
+               <system value="urn:ietf:rfc:3986"/>
+               <value value="urn:uuid:E5F37C95-E245-441A-998F-BAD2B262DF65"/>
+            </identifier>
             <clinicalStatus>
                <coding>
                   <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
@@ -493,19 +512,20 @@
             <type value="intolerance"/>
             <code>
                <coding>
-                  <system value="http://hl7.org/fhir/uv/ips/CodeSystem/absent-unknown-uv-ips"/>
-                  <code value="no-known-allergies"/>
-                  <display value="No information about allergies"/>
+                  <system value="http://snomed.info/sct"/>
+                  <code value="294499007"/>
+                  <display value="Allergy to penicillin G"/>
                </coding>
             </code>
             <patient>
-               <reference value="urn:uuid:a885b2c3-6356-464d-81aa-87e516115de4"/>
+               <reference value="urn:uuid:a1acf22a-f0a0-4d6c-a092-e53d778b4cc6"/>
             </patient>
+            <onsetDateTime value="2025-06-13"/>
          </AllergyIntolerance>
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:d6df5623-6b0d-426e-97e4-215806bc8e4a"/>
+      <fullUrl value="urn:uuid:23881aec-86f9-4ac7-bb03-d03aaca68bc0"/>
       <resource>
          <Condition>
             <clinicalStatus>
@@ -529,18 +549,18 @@
                </coding>
             </code>
             <subject>
-               <reference value="urn:uuid:a885b2c3-6356-464d-81aa-87e516115de4"/>
+               <reference value="urn:uuid:a1acf22a-f0a0-4d6c-a092-e53d778b4cc6"/>
             </subject>
          </Condition>
       </resource>
    </entry>
    <entry>
-      <fullUrl value="urn:uuid:a6aac346-65b3-4579-8a9b-fd792a45583a"/>
+      <fullUrl value="urn:uuid:16db6a45-dfa3-498e-b682-161ee0376a35"/>
       <resource>
          <Immunization>
             <identifier>
-               <system value="urn:oid:2.16.840.1.113883.4.292.20.1.1.1.17"/>
-               <value value="VAC.72897"/>
+               <system value="urn:uuid:4a9c441d-ddde-4acf-9140-8071b08e4190"/>
+               <value value="#VAC.72897"/>
             </identifier>
             <status value="completed"/>
             <vaccineCode>
@@ -551,7 +571,7 @@
                </coding>
             </vaccineCode>
             <patient>
-               <reference value="urn:uuid:a885b2c3-6356-464d-81aa-87e516115de4"/>
+               <reference value="urn:uuid:a1acf22a-f0a0-4d6c-a092-e53d778b4cc6"/>
             </patient>
             <occurrenceDateTime value="1970-06-15"/>
             <doseQuantity>

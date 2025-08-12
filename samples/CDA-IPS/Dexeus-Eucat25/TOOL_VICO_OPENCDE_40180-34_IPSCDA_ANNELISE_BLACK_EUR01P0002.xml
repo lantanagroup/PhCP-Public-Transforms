@@ -3,10 +3,10 @@
     <typeId extension="POCD_HD000040" root="2.16.840.1.113883.1.3"/>
     <templateId extension="2.16.840.1.113883.4.292.20.1.1.13.296" root="2.16.840.1.113883.4.292.20.1.1.13"/>
     <templateId root="2.16.840.1.113883.10.22.1.1"/>
-    <id extension="IPS_2025015760_1" root="2.16.840.1.113883.4.292.20.1.1.1.23"/>
+    <id extension="IPS_2025015760_7" root="2.16.840.1.113883.4.292.20.1.1.1.23"/>
     <code code="60591-5" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Patient Summary"/>
     <title>International Patient Summary.</title>
-    <effectiveTime value="202506191106+0200"/>
+    <effectiveTime value="202506231452+0200"/>
     <confidentialityCode code="N" codeSystem="2.16.840.1.113883.5.25"/>
     <languageCode code="en-GB"/>
     <recordTarget>
@@ -27,13 +27,13 @@
                     <family>BLACK</family>
                     <family>.</family>
                 </name>
-                <administrativeGenderCode code="M" codeSystem="2.16.840.1.113883.5.1"/>
+                <administrativeGenderCode code="F" codeSystem="2.16.840.1.113883.5.1"/>
                 <birthTime value="19880615"/>
             </patient>
         </patientRole>
     </recordTarget>
     <author>
-        <time value="202506191106+0200"/>
+        <time value="202506231452+0200"/>
         <assignedAuthor>
             <id extension="RICSAB" root="2.16.840.1.113883.4.292.20.1.1.14.1"/>
             <id extension="080837292" root="2.16.840.1.113883.2.19.10.8"/>
@@ -72,7 +72,7 @@
         </assignedCustodian>
     </custodian>
     <legalAuthenticator>
-        <time value="202506191106+0200"/>
+        <time value="202506231452+0200"/>
         <signatureCode code="S"/>
         <assignedEntity>
             <id extension="RICSAB" root="2.16.840.1.113883.4.292.20.1.1.14.1"/>
@@ -103,7 +103,7 @@
     </legalAuthenticator>
     <documentationOf>
         <serviceEvent classCode="PCPR" moodCode="EVN">
-            <effectiveTime value="202506191106+0200">
+            <effectiveTime value="202506231452+0200">
                 <low nullFlavor="NA"/>
                 <high nullFlavor="NA"/>
             </effectiveTime>
@@ -113,7 +113,7 @@
                     <originalText>Primary Care Provider</originalText>
                 </functionCode>
                 <time>
-                    <low value="202506191106+0200"/>
+                    <low value="202506231452+0200"/>
                     <high nullFlavor="NA"/>
                 </time>
                 <assignedEntity>
@@ -147,7 +147,7 @@
     </documentationOf>
     <relatedDocument typeCode="RPLC">
         <parentDocument>
-            <id extension="IPS_2025015760_0" root="2.16.840.1.113883.4.292.20.1.1.1.23"/>
+            <id extension="IPS_2025015760_6" root="2.16.840.1.113883.4.292.20.1.1.1.23"/>
         </parentDocument>
     </relatedDocument>
     <component>
@@ -369,7 +369,7 @@
             <component>
                 <section>
                     <templateId root="2.16.840.1.113883.10.22.3.2"/>
-                    <id root="3E5DA652-246D-4F0F-8940-72A8E8757C99"/>
+                    <id root="FC0A049F-EA27-4292-B91F-9B9661EF7795"/>
                     <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Alergies, adverse reactions, alerts"/>
                     <title>Allergies and Other Adverse Reactions</title>
                     <text>
@@ -523,9 +523,157 @@
                 </section>
             </component>
             <component>
+                <section classCode="DOCSECT">
+                    <templateId root="2.16.840.1.113883.10.22.3.11"/>
+                    <id extension="--example only--" root="1.2.3.999"/>
+                    <code code="10162-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="IPS History of pregnancy"/>
+                    <title>History of pregnancy</title>
+                    <text>
+                        <paragraph>                  Pregnancy Status              </paragraph>
+                        <table border="1PX">
+                            <tbody>
+                                <tr>
+                                    <th>Status</th>
+                                    <th>Expected Delivery Date</th>
+                                </tr>
+                                <tr ID="PREG.STAT.1">
+                                    <td>
+                                        <content>Pregnancy (finding)</content>
+                                    </td>
+                                    <td>
+                                        <content/>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <paragraph>                  Pregnancy Outcomes              </paragraph>
+                        <table border="1PX">
+                            <tbody>
+                                <tr>
+                                    <th>Pregnancies</th>
+                                    <th>Deliveries</th>
+                                    <th>Abortions</th>
+                                    <th>Ecotopic</th>
+                                    <th>Live births</th>
+                                </tr>
+                                <tr>
+                                    <td ID="PREG.P">
+                                        <content>1</content>
+                                    </td>
+                                    <td ID="PREG.D">
+                                        <content>1</content>
+                                    </td>
+                                    <td ID="PREG.A">
+                                        <content>0</content>
+                                    </td>
+                                    <td ID="PREG.E">
+                                        <content>0</content>
+                                    </td>
+                                    <td ID="PREG.L">
+                                        <content>0</content>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                        <paragraph>                  Previous pregnancies              </paragraph>
+                        <table border="1PX">
+                            <tbody>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Outcome</th>
+                                    <th>Fetus</th>
+                                </tr>
+                                <tr ID="PREG.2025009545">
+                                    <td>
+                                        <content>2021-03-28</content>
+                                    </td>
+                                    <td>
+                                        <content>Parto</content>
+                                    </td>
+                                    <td>
+                                        <content>1</content>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </text>
+                    <entry contextConductionInd="true" typeCode="COMP">
+                        <!--  template 2.16.840.1.113883.10.22.4.27 "IPS Pregnancy Status Observation" (2020-05-07T19:22:01)  -->
+                        <observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.10.22.4.27"/>
+                            <code code="82810-3" codeSystem="2.16.840.1.113883.6.1"/>
+                            <statusCode code="completed"/>
+                            <value code="60001007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Not pregnant (finding)" xsi:type="CD">
+                                <originalText>
+                                    <reference value="#PREG.STAT.1"/>
+                                </originalText>
+                            </value>
+                            <entryRelationship typeCode="COMP">
+                                <!--  template 2.16.840.1.113883.10.22.4.29 "IPS Pregnancy Expected Delivery Date Observation" (dynamic)  -->
+                                <observation classCode="OBS" moodCode="EVN">
+                                    <templateId root="2.16.840.1.113883.10.22.4.29"/>
+                                    <code code="11778-8" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Delivery date estimated (clinical)"/>
+                                    <statusCode code="completed"/>
+                                    <!-- RB: Data Prevista del Part -->
+                                    <value value="20251024" xsi:type="TS"/>
+                                </observation>
+                            </entryRelationship>
+                        </observation>
+                    </entry>
+                    <entry contextConductionInd="true" typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.10.22.4.28"/>
+                            <code code="11636-8" codeSystem="2.16.840.1.113883.6.1" displayName="[#] Births.live">
+                                <originalText>
+                                    <reference value="#PREG.L"/>
+                                </originalText>
+                            </code>
+                            <statusCode code="completed"/>
+                            <value value="1" xsi:type="INT"/>
+                        </observation>
+                    </entry>
+                    <entry contextConductionInd="true" typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.10.22.4.28"/>
+                            <code code="11639-2" codeSystem="2.16.840.1.113883.6.1" displayName="[#] Births.term">
+                                <originalText>
+                                    <reference value="#PREG.D"/>
+                                </originalText>
+                            </code>
+                            <statusCode code="completed"/>
+                            <value value="1" xsi:type="INT"/>
+                        </observation>
+                    </entry>
+                    <entry contextConductionInd="true" typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.10.22.4.28"/>
+                            <code code="11612-9" codeSystem="2.16.840.1.113883.6.1" displayName="[#] Abortions">
+                                <originalText>
+                                    <reference value="#PREG.A"/>
+                                </originalText>
+                            </code>
+                            <statusCode code="completed"/>
+                            <value value="1" xsi:type="INT"/>
+                        </observation>
+                    </entry>
+                    <entry contextConductionInd="true" typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                            <templateId root="2.16.840.1.113883.10.22.4.28"/>
+                            <code code="33065-4" codeSystem="2.16.840.1.113883.6.1" displayName="[#] Ectopic pregnancy">
+                                <originalText>
+                                    <reference value="#PREG.E"/>
+                                </originalText>
+                            </code>
+                            <statusCode code="completed"/>
+                            <value value="1" xsi:type="INT"/>
+                        </observation>
+                    </entry>
+                </section>
+            </component>
+            <component>
                 <section>
                     <templateId root="2.16.840.1.113883.10.22.3.5"/>
-                    <id root="1E6EB3A7-344D-429A-86E0-77ED32CBA4FC"/>
+                    <id root="530543F2-4723-4D72-9F1A-8674C12C5FDC"/>
                     <code code="11369-6" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="History of immunizations"/>
                     <title>Immunizations</title>
                     <text>

@@ -189,26 +189,76 @@
                     <code code="48765-2" codeSystem="2.16.840.1.113883.6.1" codeSystemName="LOINC" displayName="Alergies, adverse reactions, alerts"/>
                     <title>Allergies and Other Adverse Reactions</title>
                     <text>
-                        <content ID="ALE">No known allergies</content>
+                        <table>
+                            <tbody>
+                                <tr>
+                                    <th>Alert</th>
+                                    <th>Causative agent</th>
+                                    <th>Manifestation</th>
+                                    <th>Onset time</th>
+                                </tr>
+                                <tr>
+                                    <td ID="ALE.1.1">ALTM 416098002 Drug allergy</td>
+                                    <td ID="ALE.1.2">SNOMED CT 294499007 Allergy to penicillin G</td>
+                                    <td>No Disponible</td>
+                                    <td ID="ALE.1.3">2025-06-13</td>
+                                </tr>
+                            </tbody>
+                        </table>
                     </text>
                     <entry typeCode="DRIV">
                         <act classCode="ACT" moodCode="EVN">
                             <templateId root="2.16.840.1.113883.10.22.4.5"/>
-                            <id root="164579CD-2C7B-4AA0-B6CA-658C7326F8EE"/>
+                            <id root="6D933D92-2243-4384-A62F-AA97F77E9DEA"/>
                             <code code="CONC" codeSystem="2.16.840.1.113883.5.6"/>
                             <statusCode code="active"/>
                             <effectiveTime>
-                                <low nullFlavor="UNK"/>
+                                <low value="20250613"/>
                             </effectiveTime>
-                            <entryRelationship inversionInd="false" typeCode="SUBJ">
+                            <entryRelationship typeCode="SUBJ" inversionInd="false">
                                 <observation classCode="OBS" moodCode="EVN">
                                     <templateId root="2.16.840.1.113883.10.22.4.1"/>
+                                    <id root="E5F37C95-E245-441A-998F-BAD2B262DF65"/>
                                     <code code="OINT" codeSystem="2.16.840.1.113883.5.4" displayName="Allergy or Intolerances"/>
                                     <statusCode code="completed"/>
                                     <effectiveTime>
-                                        <low nullFlavor="NA"/>
+                                        <low value="20250613"/>
                                     </effectiveTime>
-                                    <value code="no-known-allergies" codeSystem="2.16.840.1.113883.5.1150.1" displayName="No information about allergies" xsi:type="CD"/>
+                                    <value xsi:type="CD" code="294499007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Allergy to penicillin G">
+                                        <originalText>
+                                            <reference value="#ALE.1.1"/>
+                                        </originalText>
+                                    </value>
+                                    <participant typeCode="CSM">
+                                        <participantRole classCode="MANU">
+                                            <playingEntity classCode="MMAT">
+                                                <code code="294499007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Allergy to penicillin G">
+                                                    <originalText>
+                                                        <reference value="#ALE.1.2"/>
+                                                    </originalText>
+                                                </code>
+                                            </playingEntity>
+                                        </participantRole>
+                                    </participant>
+                                    <entryRelationship typeCode="MFST">
+                                        <templateId root="1.3.6.1.4.1.19376.1.5.3.1.4.6.1"/>
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <templateId root="1.3.6.1.4.1.19376.1.5.3.1.4.5"/>
+                                            <templateId root="2.16.840.1.113883.10.20.1.28"/>
+                                            <templateId root="2.16.840.1.113883.10.20.1.54"/>
+                                            <id root="C1AC8D42-A500-4171-87B8-BC8B6A41C378"/>
+                                            <code code="418799008" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT" displayName="Finding reported by subject or history provider">
+                                                <originalText>
+                                                    <reference value="#ALE.1.3"/>
+                                                </originalText>
+                                            </code>
+                                            <statusCode code="completed"/>
+                                            <effectiveTime>
+                                                <low value="20250613"/>
+                                            </effectiveTime>
+                                            <value xsi:type="CD" code="294499007" codeSystem="2.16.840.1.113883.6.96" codeSystemName="SNOMED CT"/>
+                                        </observation>
+                                    </entryRelationship>
                                 </observation>
                             </entryRelationship>
                         </act>

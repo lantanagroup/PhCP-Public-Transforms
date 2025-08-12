@@ -10,6 +10,46 @@
                         <scenarioAssociation-array>
                             <scenarioAssociation>
                                 <field name="url">
+                                    <String>samples/CDA-IPS/Dexeus-Eucat25/TOOL_VICO_OPENCDE_40180-34_IPSCDA_MARY_GINES_EUR01P0020.xml</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>SaxonPE-cda2fhir</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>XSL</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                            <scenarioAssociation>
+                                <field name="url">
+                                    <String>samples/CDA-IPS/Dexeus-Eucat25/TOOL_VICO_OPENCDE_40180-34_IPSCDA_ANNELISE_BLACK_EUR01P0002.xml</String>
+                                </field>
+                                <field name="scenarioIds">
+                                    <list>
+                                        <String>SaxonPE-cda2fhir</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioTypes">
+                                    <list>
+                                        <String>XSL</String>
+                                    </list>
+                                </field>
+                                <field name="scenarioStorageLocations">
+                                    <list>
+                                        <Byte>2</Byte>
+                                    </list>
+                                </field>
+                            </scenarioAssociation>
+                            <scenarioAssociation>
+                                <field name="url">
                                     <String>samples/CDA-IPS/Dexeus-Eucat25/TOOL_VICO_OPENCDE%20_40180-34_IPSCDA_ALLEN_PERLOT_EUR01P0013.xml</String>
                                 </field>
                                 <field name="scenarioIds">
@@ -51,26 +91,6 @@
                             <scenarioAssociation>
                                 <field name="url">
                                     <String>samples/CDA-IPS/Dexeus-Eucat25/TOOL_VICO_OPENCDE_40180-34_IPSCDA_CHARLES_MERLOT_EUR01P0008.xml</String>
-                                </field>
-                                <field name="scenarioIds">
-                                    <list>
-                                        <String>SaxonPE-cda2fhir</String>
-                                    </list>
-                                </field>
-                                <field name="scenarioTypes">
-                                    <list>
-                                        <String>XSL</String>
-                                    </list>
-                                </field>
-                                <field name="scenarioStorageLocations">
-                                    <list>
-                                        <Byte>2</Byte>
-                                    </list>
-                                </field>
-                            </scenarioAssociation>
-                            <scenarioAssociation>
-                                <field name="url">
-                                    <String>samples/CDA-IPS/Dexeus-Eucat25/TOOL_VICO_OPENCDE_40180-34_IPSCDA_MARY_GINES_EUR01P0020.xml</String>
                                 </field>
                                 <field name="scenarioIds">
                                     <list>
